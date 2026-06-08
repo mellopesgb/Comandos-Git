@@ -1,0 +1,14 @@
+git init-> inicializa o rastreio do repositorio.
+git add -> adiciona os arquivos na área de rastreio.
+git status-> serve para verificar o status do repositorio.
+git commit -m""-> salva as alteraçoes realizadas no repositorio
+git log-> serve para vizualizar o histório de commits.
+git config --global user.nome->configura o nome do úsuario na máquina.
+git config --global user.email->configura do úsuario na máquina.
+git clone-> clona o repositório
+git branch->serve para visualizar as branches na máquina.
+git branch nome-da-branch->cria uma nova branch.
+git checkout->serve para trocar a branch.
+git pull->serve para puxar as alteraçoes que estão salvas no GitHub.
+git push->serve para enviar as alteraçoes do repositório local para o GitHub
+git merge->mescla o conteúdo de duas branches diferentes.
